@@ -1,0 +1,92 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Next.js build
+.next/
+out/
+.build/
+
+# Production
+/dist
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.vscode/
+.vscode/*
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Docker
+docker-compose.override.yml
+**/Dockerfile
+**/docker-compose.yml
+**/docker-compose.*.yml
+*.tar
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.envrc
+.env/
+.Python
+
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test outputs
+coverage/
+*.lcov
+
+# Misc
+*.local
+*.log
+.idea/
+
+# Lock files (if you prefer to ignore any lockfiles, uncomment)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Custom
+.secrets/
+
+# Allow GitHub Codespaces
+.devcontainer/
+
+# Ignore generated docs
+docs/
+
+# Ignore build artifacts from other languages
+target/
+bin/
+obj/
+
+# Ignore PowerShell history
+ConsoleHost_history.txt
